@@ -33,7 +33,7 @@ public class MainSystem {
         banksys.performDeposit(500);
         banksys.printStatement();
         banksys.performWithdraw(250);
-        banksys.printStatement();
+
         banksys.deleteAccount("00044");
         banksys.deleteAccount("00033");
 
@@ -46,5 +46,8 @@ public class MainSystem {
         else{
             System.out.println("\nFound the customer>> \n"+baccnt2);
         }
+
+        banksys.performTransfer("00011", 1000, "00055");
+        banksys.printStatement();
     }
 }

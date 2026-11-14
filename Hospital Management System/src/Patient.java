@@ -17,18 +17,7 @@ public class Patient {
     public int getId() {
         return id;
     }
-    public String getName() {
-        return name;
-    }
-    public String getProblem() {
-        return problem;
-    }
-    public String getBedID() {
-        return bedID;
-    }
-    public String getWardID() {
-        return wardID;
-    }
+
 
     public void getPatientInfo()
     {
@@ -37,6 +26,9 @@ public class Patient {
         System.out.println("Problem: " + this.problem);
         System.out.println("Word No.: " + this.wardID);
         System.out.println("Bed No.: " + this.bedID);
+    }
+    public String toString(){
+        return id + "\t" + name + "\t" + problem + "\t" + wardID + "\t" + bedID;
     }
 
 }

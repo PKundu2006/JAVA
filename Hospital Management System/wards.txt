@@ -1,0 +1,21 @@
+WRD-01
+Cardiology
+Heart and cardiovascular care unit
+WRD-02
+Neurology
+Brain and nervous system treatment center
+WRD-03
+Pediatrics
+Medical care for infants, children, and adolescents
+WRD-04
+Orthopedics
+Musculoskeletal, bone, and joint injury care
+WRD-05
+Oncology
+Cancer diagnosis and chemotherapy treatment
+WRD-06
+Emergency
+24/7 acute trauma and urgent medical response
+WRD-07
+Gynecology
+Women's reproductive health and maternity services

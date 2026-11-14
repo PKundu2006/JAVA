@@ -1,8 +1,7 @@
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class Doctor {
-    private int id;
+    private String id;
     private String name;
     private String ward;
     private String Expertise;
@@ -12,7 +11,7 @@ public class Doctor {
     private ArrayList<Patient> patients = new ArrayList<>(10);
 
 
-    public Doctor(int id, String name, String ward, String Expertise, String Qualification) {
+    public Doctor(String id, String name, String ward, String Expertise, String Qualification) {
         this.id = id;
         this.name = name;
         this.Expertise = Expertise;
@@ -30,8 +29,11 @@ public class Doctor {
         System.out.println("No. of Patients: " + this.noOfPatients);
     }
 
-    public int getId() {
+    public String getId() {
         return id;
     }
 
+    public String toString(){
+        return this.id + "\t" + this.name  + "\t" + this.ward + "\t\t\t" + this.Expertise + "\t\t" + this.Qualification + "\t\t" + this.noOfPatients;
+    }
 }

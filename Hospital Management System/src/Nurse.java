@@ -1,16 +1,18 @@
 public class Nurse {
-    private int id;
+    private String id;
     private String name;
-    private String Expertise;
-    private String Qualification;
+    private String shift;
     private String ward;
 
-    public Nurse(int id, String name, String ward, String Expertise, String Qualification) {
+    public Nurse(String id, String name, String ward, String shift) {
         this.id = id;
         this.name = name;
-        this.Expertise = Expertise;
-        this.Qualification = Qualification;
+        this.shift = shift;
         this.ward = ward;
+    }
+
+    public String getId() {
+        return id;
     }
 
     public void getNurseInfo()
@@ -18,9 +20,12 @@ public class Nurse {
         System.out.println("Nurse ID: " + this.id);
         System.out.println("Name: " + this.name);
         System.out.println("Ward: " + this.ward);
-        System.out.println("Expertise: " + this.Expertise);
-        System.out.println("Qualification: " + this.Qualification);
+        System.out.println("Shift: " + this.shift);
 
+    }
+
+    public String toString(){
+        return id + "\t" + name + "\t" + ward + "\t" + shift;
     }
 
 }

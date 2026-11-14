@@ -1,0 +1,81 @@
+DOC-101
+Dr. Sarah Jenkins
+Cardiology
+Heart Surgery
+MD, FACC
+DOC-102
+Dr. Marcus Vance
+Neurology
+Stroke Care
+MD, PhD
+DOC-103
+Dr. Elena Rostova
+Pediatrics
+Child Health
+MBBS, DCH
+DOC-104
+Dr. Tariq Mahmood
+Orthopedics
+Joint Replacement
+MS, Ortho
+DOC-105
+Dr. Priya Nair
+Oncology
+Chemotherapy
+MD, DM
+DOC-106
+Dr. David Chen
+Emergency
+Trauma Care
+MBBS, MEM
+DOC-107
+Dr. Amara Okafor
+Gynecology
+High-Risk Pregnancy
+MD, OBGYN
+DOC-108
+Dr. Lucas Silva
+Dermatology
+Skin Disorders
+MBBS, DDVL
+DOC-109
+Dr. Hannah Abbott
+Psychiatry
+Anxiety & Mood
+MD, Psych
+DOC-110
+Dr. Kenji Takahashi
+Gastroenterology
+Endoscopy
+MD, DM
+DOC-111
+Dr. Fatima Al-Mansoor
+Endocrinology
+Diabetes Care
+MBBS, MD
+DOC-112
+Dr. Samuel Ortiz
+Pulmonology
+Asthma & COPD
+MD, FCCP
+DOC-113
+Dr. Claire Bennett
+Nephrology
+Dialysis
+MD, DM
+DOC-114
+Dr. Viktor Krum
+Urology
+Kidney Stones
+MS, MCh
+DOC-115
+Dr. Nadia Khan
+Ophthalmology
+Cataract Surgery
+MBBS, MS
+
+123
+erwr
+qwer
+as
+afaf

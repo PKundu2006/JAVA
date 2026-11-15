@@ -433,6 +433,42 @@ public class Hospital {
         }
     }
 
+    public void assignPatientsToDoctor() {
+        Scanner scan = new Scanner(System.in);
+        System.out.println("----- Assigning Patients to Doctor ----");
+        System.out.print("Enter Patient ID: ");
+        try {
+            int pID = scan.nextInt();
+            scan.nextLine();
+            System.out.println("Enter Doctor ID: ");
+            String dID = scan.nextLine();
+            Patient p = null;
+            for(Patient p1 : patients){
+                if(pID == p1.getId()){
+                    p = p1;
+                }
+                System.out.println("Patient not found.");
+                return;
+            }
+            for(Doctor d1 : doctors){
+                if(Objects.equals(dID, d1.getId())){
+                    d1.addPatient(p);
+                    p.setDoctorID(d1.getId());
+                }
+                System.out.println("Doctor not found.");
+                return;
+            }
+            System.out.println("Patient added Successfully");
+            System.out.println("Press Enter to Continue...");
+            scan.nextLine();
+        }
+        catch (InputMismatchException e) {
+            System.out.println("Invalid ID");
+            System.out.println("Press Enter to retry...");
+            scan.nextLine();
+        }
+    }
+
 
     public String toString(){
 

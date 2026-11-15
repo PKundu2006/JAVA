@@ -29,6 +29,17 @@ public class Doctor {
         System.out.println("No. of Patients: " + this.noOfPatients);
     }
 
+    public void addPatient(Patient p)
+    {
+        patients.add(p);
+        noOfPatients++;
+    }
+    public void removePatient(Patient p)
+    {
+        patients.remove(p);
+        noOfPatients--;
+    }
+
     public String getId() {
         return id;
     }

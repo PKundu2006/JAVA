@@ -54,6 +54,8 @@ public class Main {
                 case 15:
                     hospital.removeNurse();
                     break;
+                case 16:
+                    hospital.assignPatientsToDoctor();
                 default:
                     break;
 

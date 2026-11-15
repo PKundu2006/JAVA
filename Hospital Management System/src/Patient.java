@@ -6,6 +6,7 @@ public class Patient {
     private String problem;
     private String bedID;
     private String wardID;
+    private String doctorID;
 
     public Patient(int id, String name, String problem, String wardID, String bedID) {
         this.id = id;
@@ -14,6 +15,11 @@ public class Patient {
         this.bedID = bedID;
         this.wardID = wardID;
     }
+
+    public void setDoctorID(String doctorID) {
+        this.doctorID = doctorID;
+    }
+
     public int getId() {
         return id;
     }

@@ -81,6 +81,7 @@ public class Main {
         System.out.println("13. Search Nurse");
         System.out.println("14. Replace Nurse");
         System.out.println("15. Delete Nurse");
+        System.out.println("16. Assign Patient to Doctor");
         System.out.println(" 0. Exit");
 
         int choice = 0;
